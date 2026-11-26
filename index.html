@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>התנדבות עם כלבים | בית חם וחברים על ארבע</title>
+  <style>
+    :root {
+      --bg: #faf7f2;
+      --surface: #ffffff;
+      --primary: #d97706;
+      --primary-dark: #b45309;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #92400e, var(--primary));
+      color: #fff;
+      padding: 3.5rem 1.5rem;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.25rem;
+      margin-bottom: 0.75rem;
+    }
+    header p {
+      font-size: 1.1rem;
+      max-width: 650px;
+      margin: 0 auto 1.5rem;
+      opacity: 0.95;
+    }
+    .btn {
+      display: inline-block;
+      background: #fff;
+      color: var(--primary-dark);
+      font-weight: 700;
+      padding: 0.75rem 1.5rem;
+      border-radius: 999px;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .btn:hover {
+      transform: translateY(-2px);
+      background: #fef3c7;
+    }
+    main {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem;
+    }
+    section {
+      margin-bottom: 3rem;
+    }
+    h2 {
+      font-size: 1.6rem;
+      margin-bottom: 1.25rem;
+      color: var(--primary-dark);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.5rem;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    }
+    .card h3 {
+      margin-bottom: 0.5rem;
+      font-size: 1.2rem;
+    }
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    form {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.75rem;
+      display: grid;
+      gap: 1rem;
+    }
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 0.7rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 1rem;
+      font-family: inherit;
+    }
+    form .btn {
+      background: var(--primary);
+      color: #fff;
+      justify-self: start;
+    }
+    form .btn:hover {
+      background: var(--primary-dark);
+    }
+    #status-msg {
+      margin-top: 0.5rem;
+      font-weight: 600;
+      color: #15803d;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>התנדבות עם כלבים</h1>
+    <p>הצטרפו להליכות, סוציאליזציה, אומנה וטיפול יומיומי בכלבים שמחכים לאהבה ולהזדמנות חדשה.</p>
+    <a href="#signup" class="btn">הצטרפו להתנדבות</a>
+  </header>
+
+  <main>
+    <section id="roles">
+      <h2>איך אפשר להתנדב?</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>הליכות והוצאת אנרגיה</h3>
+          <p>טיולים יומיים שמפחיתים סטרס, משפרים התנהגות ומעניקים לכלבים קשר אנושי קבוע.</p>
+        </div>
+        <div class="card">
+          <h3>סוציאליזציה ומשחק</h3>
+          <p>זמן משחק מבוקר, ליטוף והכרות נעימה עם אנשים וכלבים נוספים כהכנה לאימוץ.</p>
+        </div>
+        <div class="card">
+          <h3>משפחות אומנה</h3>
+          <p>אירוח זמני בבית לחיזוק הביטחון העצמי של גורים, כלבים בוגרים או כלבים מתאוששים.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="signup">
+      <h2>הרשמה לצוות המתנדבים</h2>
+      <form id="volunteer-form">
+        <div>
+          <label for="full-name">שם מלא</label>
+          <input id="full-name" name="fullName" type="text" required placeholder="לדוגמה: דני כהן" />
+        </div>
+        <div>
+          <label for="email">כתובת אימייל</label>
+          <input id="email" name="email" type="email" required placeholder="name@example.com" />
+        </div>
+        <div>
+          <label for="role">תחום התנדבות מועדף</label>
+          <select id="role" name="role">
+            <option value="walks">הליכות לכלבים</option>
+            <option value="socialization">סוציאליזציה ומשחק</option>
+            <option value="foster">אומנה בבית</option>
+          </select>
+        </div>
+        <div>
+          <label for="notes">זמינות והערות</label>
+          <textarea id="notes" name="notes" rows="3" placeholder="אילו ימים ושעות נוחים לך?"></textarea>
+        </div>
+        <button type="submit" class="btn">שליחת בקשה</button>
+        <p id="status-msg" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>נבנה באהבה לכלבים • מוכן לאירוח ב-GitHub Pages</p>
+  </footer>
+
+  <script>
+    const form = document.getElementById("volunteer-form");
+    const statusMsg = document.getElementById("status-msg");
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("full-name").value.trim();
+      statusMsg.textContent = `תודה ${name}! הבקשה נרשמה מקומית בדפדפן (לחבר לטופס אמיתי ניתן לשלב Formspree או שירות דומה).`;
+      form.reset();
+    });
+  </script>
+</body>
+</html>
